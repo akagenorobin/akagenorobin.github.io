@@ -311,7 +311,23 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: { ja: 'ミドルウェア', en: 'Middleware' },
-    items: ['MySQL', 'Docker', 'Apache', 'RabbitMQ', 'Kubernetes'],
+    items: ['MySQL', 'OpenSearch', 'Docker', 'Apache', 'RabbitMQ', 'Kubernetes'],
+  },
+  {
+    category: { ja: 'API', en: 'API' },
+    items: ['GraphQL', 'gRPC / Protocol Buffers'],
+  },
+  {
+    category: { ja: 'ツール', en: 'Tools' },
+    items: ['Terraform', 'ecspresso', 'skeema', 'Datadog'],
+  },
+  {
+    category: { ja: 'タスク管理', en: 'Task Management' },
+    items: ['Redmine', 'Jira'],
+  },
+  {
+    category: { ja: 'コード管理', en: 'Code Hosting' },
+    items: ['GitLab', 'GitHub'],
   },
 ];
 
