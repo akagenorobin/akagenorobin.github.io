@@ -165,8 +165,8 @@ export const career: CareerEntry[] = [
         period: { ja: '2026年1月 〜 現在', en: 'Jan 2026 – Present' },
         title: { ja: 'プロダクトチーム', en: 'Product Team' },
         note: {
-          ja: 'AI ナレッジプラットフォーム Qast の開発に関わっています',
-          en: 'Working on Qast, an AI knowledge platform',
+          ja: 'AI ナレッジプラットフォーム Qast の開発に関わっています。機能開発からパフォーマンス改善、新しいバックエンドサービスの立ち上げ、インフラや開発フローの整備、AI 機能の基盤づくりまで幅広く担当しています',
+          en: 'Working on Qast, an AI knowledge platform. My work spans feature development, performance tuning, launching new backend services, improving infrastructure and development workflows, and building the foundations for AI features',
         },
       },
     ],
@@ -279,7 +279,7 @@ export type SkillGroup = {
 export const skillGroups: SkillGroup[] = [
   {
     category: { ja: 'Python', en: 'Python' },
-    items: ['Flask', 'Celery', 'SQLAlchemy'],
+    items: ['Flask', 'Celery', 'SQLAlchemy', 'gRPC'],
   },
   {
     category: { ja: 'Ruby', en: 'Ruby' },
@@ -287,7 +287,7 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: { ja: 'TypeScript', en: 'TypeScript' },
-    items: ['React', 'Next.js', 'NestJS'],
+    items: ['React', 'Next.js', 'NestJS', 'GraphQL'],
   },
   {
     category: { ja: 'AWS', en: 'AWS' },
@@ -303,6 +303,8 @@ export const skillGroups: SkillGroup[] = [
       'ECS',
       'EKS',
       'Aurora',
+      'Terraform',
+      'ecspresso',
     ],
   },
   {
@@ -311,15 +313,19 @@ export const skillGroups: SkillGroup[] = [
   },
   {
     category: { ja: 'ミドルウェア', en: 'Middleware' },
-    items: ['MySQL', 'OpenSearch', 'Docker', 'Apache', 'RabbitMQ', 'Kubernetes'],
+    items: [
+      'MySQL',
+      'skeema',
+      'OpenSearch',
+      'Docker',
+      'Apache',
+      'RabbitMQ',
+      'Kubernetes',
+    ],
   },
   {
-    category: { ja: 'API', en: 'API' },
-    items: ['GraphQL', 'gRPC / Protocol Buffers'],
-  },
-  {
-    category: { ja: 'ツール', en: 'Tools' },
-    items: ['Terraform', 'ecspresso', 'skeema', 'Datadog'],
+    category: { ja: 'モニタリング', en: 'Monitoring' },
+    items: ['Datadog', 'Splunk'],
   },
   {
     category: { ja: 'タスク管理', en: 'Task Management' },
