@@ -165,8 +165,8 @@ export const career: CareerEntry[] = [
         period: { ja: '2026年1月 〜 現在', en: 'Jan 2026 – Present' },
         title: { ja: 'プロダクトチーム', en: 'Product Team' },
         note: {
-          ja: 'AI ナレッジプラットフォーム Qast の開発に関わっています。機能開発からパフォーマンス改善、新しいバックエンドサービスの立ち上げ、インフラや開発フローの整備、AI 機能の基盤づくりまで幅広く担当しています',
-          en: 'Working on Qast, an AI knowledge platform. My work spans feature development, performance tuning, launching new backend services, improving infrastructure and development workflows, and building the foundations for AI features',
+          ja: 'AI ナレッジプラットフォーム Qast の開発に関わっています',
+          en: 'Working on Qast, an AI knowledge platform',
         },
       },
     ],
@@ -251,8 +251,8 @@ export const programmingLanguages: SkillLanguage[] = [
   {
     name: { ja: 'TypeScript', en: 'TypeScript' },
     note: {
-      ja: '最近比較的よく触っている言語で、Lambda・Firebase Functions・React などを書きます',
-      en: 'My most-used language lately — Lambda, Firebase Functions, and React',
+      ja: '仕事でいちばんよく書いている言語で、NestJS の GraphQL サーバーや Next.js・React のフロントエンドを書いています',
+      en: 'The language I write most at work — GraphQL servers with NestJS, and frontends with Next.js and React',
     },
   },
   {
@@ -324,16 +324,8 @@ export const skillGroups: SkillGroup[] = [
     ],
   },
   {
-    category: { ja: 'モニタリング', en: 'Monitoring' },
-    items: ['Datadog', 'Splunk'],
-  },
-  {
-    category: { ja: 'タスク管理', en: 'Task Management' },
-    items: ['Redmine', 'Jira'],
-  },
-  {
-    category: { ja: 'コード管理', en: 'Code Hosting' },
-    items: ['GitLab', 'GitHub'],
+    category: { ja: 'その他', en: 'Others' },
+    items: ['Datadog', 'Splunk', 'Redmine', 'Jira', 'GitLab', 'GitHub'],
   },
 ];
 
