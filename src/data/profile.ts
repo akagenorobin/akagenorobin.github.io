@@ -162,11 +162,27 @@ export const career: CareerEntry[] = [
     current: true,
     roles: [
       {
-        period: { ja: '2026年1月 〜 現在', en: 'Jan 2026 – Present' },
-        title: { ja: 'プロダクトチーム', en: 'Product Team' },
+        period: { ja: '2026年8月 〜 現在', en: 'Aug 2026 – Present' },
+        title: { ja: '🐳チーム', en: '🐳 Team' },
         note: {
-          ja: 'AI ナレッジプラットフォーム Qast の開発に関わっています',
-          en: 'Working on Qast, an AI knowledge platform',
+          ja: '新規プロダクトの起ち上げを主導',
+          en: 'Leading the launch of a new product',
+        },
+      },
+      {
+        period: { ja: '2026年5月 〜 2026年7月', en: 'May 2026 – Jul 2026' },
+        title: { ja: '🔴チーム', en: '🔴 Team' },
+        note: {
+          ja: 'Qast のファイル処理システムのリプレースを担当',
+          en: 'Replaced the file-processing system of Qast',
+        },
+      },
+      {
+        period: { ja: '2026年1月 〜 2026年4月', en: 'Jan 2026 – Apr 2026' },
+        title: { ja: '🐥チーム', en: '🐥 Team' },
+        note: {
+          ja: 'Qast の新機能開発を担当',
+          en: 'Developed new features for Qast',
         },
       },
     ],
@@ -194,7 +210,7 @@ export const career: CareerEntry[] = [
           en: 'Deputy Head, Communication Platform Division',
         },
         note: {
-          ja: 'バックエンドの運用経験を活かしてプロダクトオーナーとして新規サービスの立ち上げを主導',
+          ja: 'バックエンドの運用経験を活かしてプロダクトオーナーとして新規サービスの起ち上げを主導',
           en: 'Drew on backend operations experience to lead a new service launch as product owner',
         },
       },
